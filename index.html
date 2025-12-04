@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vocabulario Comida y Cocina</title>
+<style>
+    /* ESTILOS DE LA TABLA - Copiados del archivo original */
+    body { font-family: Arial, sans-serif; padding: 20px; background-color: #f4f4f4; }
+    
+    .vocab-table {
+        width: 100%;
+        max-width: 800px; /* Evita que se estire demasiado en pantallas grandes */
+        margin: 0 auto;   /* Centra la tabla */
+        border-collapse: collapse;
+        background-color: white;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    
+    .vocab-table th, .vocab-table td {
+        padding: 15px;
+        text-align: left;
+        border-bottom: 1px solid #ddd;
+        vertical-align: middle;
+    }
+    
+    .vocab-table th {
+        background-color: #2c3e50;
+        color: white;
+        text-transform: uppercase;
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+    
+    .vocab-table tr:nth-child(even) { background-color: #f9f9f9; }
+    .vocab-table tr:hover { background-color: #f1f1f1; }
+
+    .col-audio { text-align: center; width: 80px; }
+    .col-spanish { color: #555; }
+
+    /* ESTILO DEL BOTÓN PLAY */
+    .play-btn {
+        background-color: #3498db;
+        color: white;
+        border: none;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transition: transform 0.1s, background-color 0.2s;
+    }
+    
+    .play-btn:hover { background-color: #2980b9; transform: scale(1.1); }
+    .play-btn:active { transform: scale(0.95); }
+    
+    .play-btn svg { width: 16px; height: 16px; fill: white; margin-left: 2px; }
+
+</style>
+</head>
+<body>
+
+<table class="vocab-table">
+    <thead>
+        <tr>
+            <th>ENGLISH</th>
+            <th class="col-audio">AUDIO</th>
+            <th>ESPAÑOL</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td>Beans</td><td class="col-audio"><audio id="aud-beans" src="beans.mp3"></audio><button class="play-btn" onclick="playAudio('aud-beans')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Judías</td></tr>
+        
+        <tr><td>Boil</td><td class="col-audio"><audio id="aud-boil" src="boil.mp3"></audio><button class="play-btn" onclick="playAudio('aud-boil')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Hervir</td></tr>
+        
+        <tr><td>Bread</td><td class="col-audio"><audio id="aud-bread" src="bread.mp3"></audio><button class="play-btn" onclick="playAudio('aud-bread')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Pan</td></tr>
+        
+        <tr><td>Burger</td><td class="col-audio"><audio id="aud-burger" src="burger.mp3"></audio><button class="play-btn" onclick="playAudio('aud-burger')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Hamburguesa</td></tr>
+        
+        <tr><td>Café</td><td class="col-audio"><audio id="aud-cafe" src="cafe.mp3"></audio><button class="play-btn" onclick="playAudio('aud-cafe')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Cafetería</td></tr>
+        
+        <tr><td>Coffee</td><td class="col-audio"><audio id="aud-coffee" src="coffee.mp3"></audio><button class="play-btn" onclick="playAudio('aud-coffee')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Café</td></tr>
+        
+        <tr><td>Chop</td><td class="col-audio"><audio id="aud-chop" src="chop.mp3"></audio><button class="play-btn" onclick="playAudio('aud-chop')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Cortar</td></tr>
+        
+        <tr><td>Cheese</td><td class="col-audio"><audio id="aud-cheese" src="cheese.mp3"></audio><button class="play-btn" onclick="playAudio('aud-cheese')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Queso</td></tr>
+        
+        <tr><td>Chicken</td><td class="col-audio"><audio id="aud-chicken" src="chicken.mp3"></audio><button class="play-btn" onclick="playAudio('aud-chicken')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Pollo</td></tr>
+        
+        <tr><td>Slice</td><td class="col-audio"><audio id="aud-slice" src="slice.mp3"></audio><button class="play-btn" onclick="playAudio('aud-slice')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Cortar en rebanadas</td></tr>
+        
+        <tr><td>Bake</td><td class="col-audio"><audio id="aud-bake" src="bake.mp3"></audio><button class="play-btn" onclick="playAudio('aud-bake')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Hornear</td></tr>
+        
+        <tr><td>Dessert</td><td class="col-audio"><audio id="aud-dessert" src="dessert.mp3"></audio><button class="play-btn" onclick="playAudio('aud-dessert')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Postre</td></tr>
+        
+        <tr><td>Egg</td><td class="col-audio"><audio id="aud-egg" src="egg.mp3"></audio><button class="play-btn" onclick="playAudio('aud-egg')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Huevo</td></tr>
+        
+        <tr><td>Fish</td><td class="col-audio"><audio id="aud-fish" src="fish.mp3"></audio><button class="play-btn" onclick="playAudio('aud-fish')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Pescado</td></tr>
+        
+        <tr><td>Fry</td><td class="col-audio"><audio id="aud-fry" src="fry.mp3"></audio><button class="play-btn" onclick="playAudio('aud-fry')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Freir</td></tr>
+        
+        <tr><td>Honey</td><td class="col-audio"><audio id="aud-honey" src="honey.mp3"></audio><button class="play-btn" onclick="playAudio('aud-honey')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Miel</td></tr>
+        
+        <tr><td>Jam</td><td class="col-audio"><audio id="aud-jam" src="jam.mp3"></audio><button class="play-btn" onclick="playAudio('aud-jam')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Mermelada</td></tr>
+        
+        <tr><td>Juice</td><td class="col-audio"><audio id="aud-juice" src="juice.mp3"></audio><button class="play-btn" onclick="playAudio('aud-juice')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Zumo</td></tr>
+        
+        <tr><td>Cook</td><td class="col-audio"><audio id="aud-cook" src="cook.mp3"></audio><button class="play-btn" onclick="playAudio('aud-cook')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Cocinar / cocinero</td></tr>
+        
+        <tr><td>Cooker</td><td class="col-audio"><audio id="aud-cooker" src="cooker.mp3"></audio><button class="play-btn" onclick="playAudio('aud-cooker')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Cocina (fogón)</td></tr>
+        
+        <tr><td>Chef</td><td class="col-audio"><audio id="aud-chef" src="chef.mp3"></audio><button class="play-btn" onclick="playAudio('aud-chef')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Jefe de cocina</td></tr>
+        
+        <tr><td>Oven</td><td class="col-audio"><audio id="aud-oven" src="oven.mp3"></audio><button class="play-btn" onclick="playAudio('aud-oven')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Horno</td></tr>
+        
+        <tr><td>Wash</td><td class="col-audio"><audio id="aud-wash" src="wash.mp3"></audio><button class="play-btn" onclick="playAudio('aud-wash')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Lavar</td></tr>
+        
+        <tr><td>Kitchen</td><td class="col-audio"><audio id="aud-kitchen" src="kitchen.mp3"></audio><button class="play-btn" onclick="playAudio('aud-kitchen')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Cocina</td></tr>
+        
+        <tr><td>Cuisine</td><td class="col-audio"><audio id="aud-cuisine" src="cuisine.mp3"></audio><button class="play-btn" onclick="playAudio('aud-cuisine')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Cocina (estilo)</td></tr>
+        
+        <tr><td>Lunch</td><td class="col-audio"><audio id="aud-lunch" src="lunch.mp3"></audio><button class="play-btn" onclick="playAudio('aud-lunch')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Comida (mediodía)</td></tr>
+        
+        <tr><td>Dinner</td><td class="col-audio"><audio id="aud-dinner" src="dinner.mp3"></audio><button class="play-btn" onclick="playAudio('aud-dinner')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Cena</td></tr>
+        
+        <tr><td>Plate</td><td class="col-audio"><audio id="aud-plate" src="plate.mp3"></audio><button class="play-btn" onclick="playAudio('aud-plate')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Plato</td></tr>
+        
+        <tr><td>Bowl</td><td class="col-audio"><audio id="aud-bowl" src="bowl.mp3"></audio><button class="play-btn" onclick="playAudio('aud-bowl')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Bol</td></tr>
+        
+        <tr><td>Sauce</td><td class="col-audio"><audio id="aud-sauce" src="sauce.mp3"></audio><button class="play-btn" onclick="playAudio('aud-sauce')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Salsa</td></tr>
+        
+        <tr><td>Dish</td><td class="col-audio"><audio id="aud-dish" src="dish.mp3"></audio><button class="play-btn" onclick="playAudio('aud-dish')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Plato</td></tr>
+        
+        <tr><td>Vegetables</td><td class="col-audio"><audio id="aud-vegetables" src="vegetables.mp3"></audio><button class="play-btn" onclick="playAudio('aud-vegetables')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Verduras</td></tr>
+        
+        <tr><td>Vegetarian</td><td class="col-audio"><audio id="aud-vegetarian" src="vegetarian.mp3"></audio><button class="play-btn" onclick="playAudio('aud-vegetarian')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Vegetariano</td></tr>
+        
+        <tr><td>Vegan</td><td class="col-audio"><audio id="aud-vegan" src="vegan.mp3"></audio><button class="play-btn" onclick="playAudio('aud-vegan')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Vegano</td></tr>
+        
+        <tr><td>Fast food</td><td class="col-audio"><audio id="aud-fastfood" src="fastfood.mp3"></audio><button class="play-btn" onclick="playAudio('aud-fastfood')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Comida rápida</td></tr>
+        
+        <tr><td>Takeaway</td><td class="col-audio"><audio id="aud-takeaway" src="takeaway.mp3"></audio><button class="play-btn" onclick="playAudio('aud-takeaway')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Para llevar</td></tr>
+        
+        <tr><td>Freezer</td><td class="col-audio"><audio id="aud-freezer" src="freezer.mp3"></audio><button class="play-btn" onclick="playAudio('aud-freezer')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Congelador</td></tr>
+        
+        <tr><td>Fridge</td><td class="col-audio"><audio id="aud-fridge" src="fridge.mp3"></audio><button class="play-btn" onclick="playAudio('aud-fridge')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Frigorífico</td></tr>
+        
+        <tr><td>Mix</td><td class="col-audio"><audio id="aud-mix" src="mix.mp3"></audio><button class="play-btn" onclick="playAudio('aud-mix')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Mezclar</td></tr>
+        
+        <tr><td>Soft drink</td><td class="col-audio"><audio id="aud-softdrink" src="softdrink.mp3"></audio><button class="play-btn" onclick="playAudio('aud-softdrink')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Refresco</td></tr>
+        
+        <tr><td>Fizzy drink</td><td class="col-audio"><audio id="aud-fizzy" src="fizzy.mp3"></audio><button class="play-btn" onclick="playAudio('aud-fizzy')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Bebida con gas</td></tr>
+        
+        <tr><td>Menu</td><td class="col-audio"><audio id="aud-menu" src="menu.mp3"></audio><button class="play-btn" onclick="playAudio('aud-menu')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Menú</td></tr>
+        
+        <tr><td>Feed</td><td class="col-audio"><audio id="aud-feed" src="feed.mp3"></audio><button class="play-btn" onclick="playAudio('aud-feed')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Alimentar</td></tr>
+        
+        <tr><td>Meal</td><td class="col-audio"><audio id="aud-meal" src="meal.mp3"></audio><button class="play-btn" onclick="playAudio('aud-meal')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Comida</td></tr>
+        
+        <tr><td>Recipe</td><td class="col-audio"><audio id="aud-recipe" src="recipe.mp3"></audio><button class="play-btn" onclick="playAudio('aud-recipe')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Receta</td></tr>
+    </tbody>
+</table>
+
+<script>
+    function playAudio(id) {
+        // Buscar el elemento de audio por su ID
+        var audio = document.getElementById(id);
+        
+        // Chequeo de seguridad: Si no encuentra el audio, avisa en la consola
+        if (!audio) {
+            console.error("ERROR: No encuentro la etiqueta <audio> con id: " + id);
+            return;
+        }
+
+        // 1. Pausar cualquier otro audio que esté sonando
+        document.querySelectorAll('audio').forEach(function(el) {
+            if(el !== audio) {
+                el.pause();
+                el.currentTime = 0;
+            }
+        });
+
+        // 2. Reproducir o pausar el seleccionado
+        if (audio.paused) {
+            var playPromise = audio.play();
+            if (playPromise !== undefined) {
+                playPromise.catch(function(error) {
+                    console.error("ERROR AL REPRODUCIR: Podría ser que el archivo no existe o el nombre está mal escrito (Mayúsculas/Minúsculas).", error);
+                });
+            }
+        } else {
+            audio.pause();
+        }
+    }
+</script>
+
+</body>
+</html>
